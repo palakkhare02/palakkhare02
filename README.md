@@ -46,8 +46,7 @@ Designed an interactive Excel dashboard to analyze patient flow, wait times, and
 🔹 Library Management System  
 Created a Python + SQL-based system to manage book records, user data, and transactions with CRUD operations.
 
-🔹 Python Mini Projects Collection  
-Built multiple small projects to strengthen core Python, logic building, and problem-solving skills.
+
 ---
 
 ## 📖 Currently Learning
